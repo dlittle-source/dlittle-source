@@ -65,7 +65,7 @@ I create practical learning resources and AI starter projects focused on:
 
 ## 🚀 Download My AI Starter Kits & Learning Resources
 
-https://demarkocloud.gumroad.com
+https://demarkocloud.gumroad.com/l/ngskrv
 
 ---
 
