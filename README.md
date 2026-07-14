@@ -1,6 +1,6 @@
 # Hi, I'm Demarko Little 👋
 
-## Cloud Infrastructure Engineer | DevOps Engineer | AI Platform Builder
+## Senior Cloud Platform Engineer | DevOps Engineer | AI Infrastructure Engineer
 
 I build production-ready AI applications, cloud infrastructure solutions, and enterprise DevOps platforms using modern technologies including AWS, Docker, Next.js, Node.js, and OpenAI.
 
